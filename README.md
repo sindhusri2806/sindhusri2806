@@ -82,7 +82,7 @@ A networking project involving the design of a campus network with a **main camp
 
 Beyond code, I enjoy working with people and building communities.
 
-* **Content Lead — NIAT Student General Council**
+* **Content Lead — NIAT Student General Council(Mar 2025- Apr 2026)**
 * Event organization & coordination
 * Content & social media management
 * Student community initiatives
@@ -131,10 +131,10 @@ I want to understand **how systems work, how products are built, how teams work 
 I'm always open to **interesting projects, collaborations, hackathons, tech conversations, and opportunities to learn.**
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/ahladinisindhusriyenumula/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="YOUR_PORTFOLIO_URL">
+  <a href="https://ahladini-sindhu-portfolio.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
   <a href="mailto:itssri2806@gmail.com">
