@@ -62,20 +62,17 @@ interests:
 
 ## 🚀 Featured Projects
 
-### 🐾 PawsConnect
+### 🏙️ Invisible City
 
-A prototype focused on **stray animal welfare**, designed to connect people with resources and support for animals in need.
+A work-in-progress project exploring how technology can make information about a city more accessible, interactive, and useful.
 
-### 🍽️ Delicious
-
-A restaurant landing-page concept focused on creating a clean and engaging web experience.
+> 🚧 Currently under development.
 
 ### 🌐 Campus Network Design
 
-A networking project involving the design of a campus network with a **main campus and branch network**, exploring routing and network architecture.
+A networking project involving the design of a campus network with a main campus and branch network, exploring routing and network architecture.
 
 > More projects coming as I build, break, fix, and rebuild things. 🚧
-
 ---
 
 ## 💼 Experience & Leadership
